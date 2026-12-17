@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zen Studio - Nos cours</title>
+
+        <script src="../FichiersJs/jquery.js"></script> 
+        <script src="../FichiersJs/bootstrap.js"></script>
+        <script src="../FichiersJs/index.js"></script> 
+
+        <link rel="stylesheet" href="../CSS/bootstrap.css"> 
+        <link rel="stylesheet" href="../CSS/index.css">
+
+    </head>
+
+<body>
+
+    <main class="container" >
+
+        <header class="row mb-1 py-2 rounded navbar navbar-expand-md navbar-dark" style="background-color: indianred;">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu"><span class="navbar-toggler-icon"></span></button>
+
+            <img src="../images/logo.png" height="85" width="75" class="img-fluid rounded-circle" alt="logo">
+            
+
+            <div class="collapse navbar-collapse justify-content-md-start justify-content-lg-end" id="menu">
+				<nav class="nav nav-pills  flex-column flex-md-row ">
+			        <ul class="nav nav-pills flex-column flex-md-row">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="page2.html">Nos Cours</a>
+                        </li>
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="page3.html">Bien-être</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link" href="opinion.html">Votre Opinion</a>
+                        </li>
+                    </ul>
+				</nav>
+			</div>
+        </header>
+
+
+        <div class="row" style="background-color: rgb(253, 157, 122);">
+
+            <div class="col-12 d-md-none">
+                <img src="../images/zen.png" class="img-fluid w-100" alt="image">
+            </div>
+
+            <div class="col-lg-7 carousel slide d-none d-md-block" data-ride="carousel" data-interval="2000" id="moncarousel">
+                
+                <ol class="carousel-indicators">
+                    <li data-target="#moncarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#moncarousel" data-slide-to="1"></li>
+                    <li data-target="#moncarousel" data-slide-to="2"></li>
+                    <li data-target="#moncarousel" data-slide-to="3"></li>
+                </ol>
+
+                <div class="carousel-inner" style="height: 25em;">
+                    <div class="carousel-item active"><img src="../images/pilates.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/yoga.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/zen.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/yoga2.png" class="img-fluid w-100" alt="image"></div>
+                </div>
+
+               <a href="#moncarousel" class="carousel-control-prev" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span>Précédent</span>
+               </a>
+
+                <a href="#moncarousel" class="carousel-control-next" data-slide="next">
+                    <span>Suivant</span>
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+
+            </div>
+
+            <div class="col-lg-5 text-justify" id="cours">
+
+                <h1>Nos cours</h1>
+                <p>Découvrez nos différentes disciplines adaptées à tous les niveaux. Que vous souhaitiez gagner en souplesse, renforcer votre corps ou apaiser votre esprit, nos instructeurs certifiés vous accompagnent à chaque séance.</p>
+               
+            </div>
+
+        </div>
+
+        <div class="row contenu" >
+
+            <div class="col-lg-3 text-justify" style="background-color: rgb(250, 159, 126);">
+                <h2>Sommaire</h2>
+                <p>Accédez directement au cours qui vous intéresse :</p>
+                <ul>
+                    <li><a href="#yoga"><strong>Le yoga</strong></a></li>
+                    <li><a href="#pilates"><strong>Le pilates</strong></a></li>
+                    <li><a href="#meditation"><strong>La méditation</strong></a></li>
+                </ul>
+            </div>
+            
+
+            <div class="col-lg-6 text-justify" style="background-color: rgb(248, 144, 106);">
+
+                <div class="row">
+
+                    <div class="col-lg-7" >
+                        <h2 id="yoga">Yoga</h2>
+                        <p>Un cours de yoga dure de 1 h à 1 h 30 et convient à tous les niveaux. Il aide à délier les tensions et à retrouver le calme.</p>
+                        <ol>
+                            <li>Échauffement et mouvements doux</li>
+                            <li>Postures et respiration</li>
+                            <li>Relaxation finale</li>
+                        </ol>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <h2 id="pilates">Pilates</h2>
+                        <p>Le pilates renforce les muscles profonds et améliore la posture, en douceur et sans impact. Les cours durent 55 minutes.</p>
+                       
+                        <ul>
+                            <li>Renforcement du centre du corps</li>
+                            <li>Meilleure souplesse</li>
+                            <li>Moins de douleurs au dos</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h2 id="meditation">Méditation</h2>
+                        <p>Nos séances guidées de 30 minutes apaisent l'esprit et réduisent le stress. Aucune expérience n'est nécessaire, il suffit de venir détendu.</p>
+                        <ol>
+                            <li>Installation confortable</li>
+                            <li>Respiration guidée</li>
+                            <li>Retour au calme</li>
+                        </ol>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 text-justify" style="background-color: rgb(250, 159, 126);"> 
+                <h2>Tarifs</h2>
+                <p>Choisissez la formule qui vous convient :</p>
+
+                <ul>
+                    <li>Cours à l'unité : 20 $</li>
+                    <li>Carte de 10 cours : 160 $</li>
+                    <li>Abonnement mensuel illimité : 90 $</li>
+                    <li>Premier cours d'essai : gratuit</li>
+                </ul>
+            </div>
+
+        </div>
+
+    <footer class="row mb-3 py-2 text-white" style="background-color: indianred;">
+
+    <div class="col-lg-12 text-center">
+        <p>&copy; 2026 Zen Studio</p>
+    </div>
+
+    </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* ===== Style général ===== */
+body{
+    font-family: verdana;
+}
+ 
+/* Titres */
+h1, h2, h3{
+    color: #4a2c2a;
+    font-weight: bold;
+}
+
+/* Taille des h2 pour éviter que le titre "Alimentation" déborde */
+h2{
+    font-size: 1.5em;
+}
+ 
+/* ===== Menu de navigation ===== */
+.nav-pills a{
+    color: white;
+}
+ 
+/* Survol de la souris sur un lien du menu */
+.nav-pills a:hover{
+    background-color: coral;
+    color: white;
+}
+ 
+/* Clic sur un lien du menu */
+.nav-pills a:active{
+    background-color: yellow;
+    color: black;
+}
+ 
+/* ===== Liens dans le contenu ===== */
+.contenu a, .liens a{
+    color: #4a2c2a;
+    font-weight: bold;
+}
+ 
+/* Survol de la souris */
+.contenu a:hover, .liens a:hover{
+    color: white;
+    background-color: #4a2c2a;
+    text-decoration: none;
+}
+ 
+/* Clic */
+.contenu a:active, .liens a:active{
+    color: yellow;
+}
+ 
+/* ===== Listes ===== */
+ul{
+    list-style-type: square;
+    color: #4a2c2a;
+}
+ 
+ol{
+    list-style-type: upper-roman;
+    color: #4a2c2a;
+    font-style: italic;
+}
+ 
+/* ===== Classes utilisées par jQuery (page 3) ===== */
+.Survol{
+    color: white;
+    background-color: #4a2c2a;
+    padding: 5px;
+}
+
+/* ===== Classes utilisées par jQuery (page 4) ===== */
+.NouvelleSuggestion{
+    color: red;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ===== Nouvelles suggestions ajoutées (page 4) ===== */
+.NouvelleSuggestion{
+    color: red;
+    font-style: italic;
+    font-weight: bold;
+}
