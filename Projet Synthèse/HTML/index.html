@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zen Studio - Accueil</title>
+
+        <script src="../FichiersJs/jquery.js"></script> 
+        <script src="../FichiersJs/bootstrap.js"></script>
+        <script src="../FichiersJs/index.js"></script> 
+
+        <link rel="stylesheet" href="../CSS/bootstrap.css"> 
+        <link rel="stylesheet" href="../CSS/index.css">
+
+    </head>
+
+<body>
+
+    <main class="container" >
+
+        <header class="row mb-1 py-2 rounded navbar navbar-expand-md navbar-dark" style="background-color: indianred;">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu"><span class="navbar-toggler-icon"></span></button>
+
+            <img src="../images/logo.png" height="85" width="75" class="img-fluid rounded-circle" alt="logo">
+            
+
+            <div class="collapse navbar-collapse justify-content-md-start justify-content-lg-end" id="menu">
+				<nav class="nav nav-pills  flex-column flex-md-row ">
+			        <ul class="nav nav-pills flex-column flex-md-row">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="page2.html">Nos Cours</a>
+                        </li>
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="page3.html">Bien-être</a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link" href="opinion.html">Votre Opinion</a>
+                        </li>
+                    </ul>
+				</nav>
+			</div>
+        </header>
+
+
+        <div class="row" style="background-color: rgb(250, 184, 160);">
+
+            <div class="col-12 d-md-none">
+                <img src="../images/zen.png" class="img-fluid w-100" alt="image">
+            </div>
+
+            <div class="col-lg-7 carousel slide d-none d-md-block" data-ride="carousel" data-interval="2000" id="moncarousel">
+                
+                <ol class="carousel-indicators">
+                    <li data-target="#moncarousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#moncarousel" data-slide-to="1"></li>
+                    <li data-target="#moncarousel" data-slide-to="2"></li>
+                    <li data-target="#moncarousel" data-slide-to="3"></li>
+                </ol>
+
+                <div class="carousel-inner" style="height: 25em;">
+                    <div class="carousel-item active"><img src="../images/pilates.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/yoga.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/zen.png" class="img-fluid w-100" alt="image"></div>
+                    <div class="carousel-item"><img src="../images/yoga2.png" class="img-fluid w-100" alt="image"></div>
+                </div>
+
+               <a href="#moncarousel" class="carousel-control-prev" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span>Précédent</span>
+               </a>
+
+                <a href="#moncarousel" class="carousel-control-next" data-slide="next">
+                    <span>Suivant</span>
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+
+            </div>
+
+            <div class="col-lg-5 text-justify" id="apropos">
+
+                <h1>À propos de nous</h1>
+                <p>Votre studio de yoga et de pilates à Montréal. Retrouvez votre calme, votre souplesse et votre énergie dans un espace pensé pour votre bien-être.</p>
+            
+                <button type="button" class="btn btn-primary bouton">Afficher / Masquer</button>
+                
+                <div class="page1">
+                    <p>Cours pour tous les niveaux, en groupe ou en privé.</p>
+                </div>
+                
+            </div>
+
+        </div>
+
+        <div class="row" >
+
+            <div class="col-lg-3 text-justify" style="background-color: rgb(243, 164, 135);">
+                <h2>Nos services</h2>
+                <p>Au Zen Studio, nous offrons des cours pour tous les niveaux, dans une ambiance calme et accueillante :</p>
+                <ul>
+                    <li><strong>Yoga</strong> : Postures, respiration et relaxation.</li>
+                    <li><strong>Pilates</strong> : Exercices de renforcement et de souplesse pour tonifier le corps en douceur.</li>
+                    <li><strong>Méditation</strong> : Séances guidées pour apaiser l'esprit et réduire le stress.</li>
+                </ul>
+            </div>
+            
+
+            <div class="col-lg-9 text-justify" style="background-color: rgb(248, 154, 119);">
+
+                <div class="row">
+
+                    <div class="col-lg-6" >
+                        <h2>Horaire</h2>
+                        <p>Nous sommes ouverts toute la semaine :</p>
+                        <ul>
+                            <li><strong>Lundi au jeudi :</strong> 6h à 22h</li>
+                            <li><strong>Vendredi :</strong> 6h à 18h</li>
+                            <li><strong>Samedi :</strong> 9h à 15h</li>
+                            <li><strong>Dimanche :</strong> fermé</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-6" id="contact" style="background-color: rgb(248, 154, 119);">
+                        <h2>Contact</h2>
+
+                        <button class="btn btn-primary col-6 my-3" type="button" data-toggle="collapse" data-target="#coordonnees">Coordonnées</button>
+
+                        <div class="collapse" id="coordonnees">
+                            <p>123, rue des Lotus<br>Montréal (Québec) H2X 1Y4</p>
+                            <p>Téléphone : 514 555-0123</p>
+                            <p>Courriel : info@zenstudio.ca</p>
+                            <img src="../images/emplacement.png.webp" class="img-fluid" alt="Emplacement du studio">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    <footer class="row mb-3 py-2 text-white" style="background-color: indianred;">
+
+    <div class="col-lg-12 text-center">
+        <p>&copy; 2026 Zen Studio</p>
+    </div>
+
+    </footer>
+
+    </main>
+
+</body>
+</html>
